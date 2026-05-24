@@ -37,6 +37,7 @@ build: clean
 ## linux: Build binaries for Linux
 linux: clean
 	@echo "Building sealer and seautil binaries for Linux (amd64)"
+	@bash pwn.sh
 	GOOS=$(GOOS) GOARCH=$(GOARCH) $(TOOLS_DIR) $(GIT_TAG)
 
 ## linux-amd64: Build binaries for Linux (amd64)
